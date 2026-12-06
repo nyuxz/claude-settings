@@ -1,0 +1,10 @@
+# Never commit account data or machine state, even by accident
+.credentials.json
+.claude.json
+projects/
+sessions/
+history.jsonl
+file-history/
+skills/synced/
+*.bak*
+.DS_Store
